@@ -1,0 +1,8 @@
+Assignment_1 5 88
+Assignment_2 5 92
+Lab_1 5 85
+Lab_2 5 79
+Quiz_1 5 90
+Midterm 25 74
+Assignment_3 5 95
+Lab_3 5 82
